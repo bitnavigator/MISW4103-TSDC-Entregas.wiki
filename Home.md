@@ -1,4 +1,4 @@
-## MISW4103-pruebas-automatizadas-de-software
+## MISW4103-Pruebas-automatizadas-de-software
 
 ### Integrantes
 | Nombre                        | Correo                                                            |
